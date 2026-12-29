@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:56:49.826Z",
+  "generated_at": "2026-12-29T13:56:56.261Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
@@ -17,7 +17,7 @@
       "file_name": "E2EBig.jar",
       "download_url": "https://github.com/imkopzpuki/gaming-portal-files/releases/download/mod-3b851e4fb5947803/3b851e4fb5947803-E2EBig.jar",
       "file_size": 1153437,
-      "downloads": 0,
+      "downloads": 1,
       "created_at": "2026-12-29T13:56:49.822Z",
       "updated_at": "2026-12-29T13:56:49.822Z",
       "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/mod/3b851e4fb5947803",
@@ -65,6 +65,24 @@
     }
   ],
   "scenarios": [
+    {
+      "id": "89f8c72de92933b9",
+      "name": "E2E Quest",
+      "description": "тест",
+      "category": "Квест",
+      "author_id": "944490924208169021",
+      "author_name": "mkop23op",
+      "preview_path": "scenarios/previews/89f8c72de92933b9-preview.png",
+      "file_path": "scenarios/files/89f8c72de92933b9-quest.yml",
+      "file_name": "quest.yml",
+      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/scenarios/files/89f8c72de92933b9-quest.yml",
+      "file_size": 64,
+      "downloads": 0,
+      "created_at": "2026-12-29T13:56:56.259Z",
+      "updated_at": "2026-12-29T13:56:56.259Z",
+      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/scenario/89f8c72de92933b9",
+      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?scenario=89f8c72de92933b9"
+    },
     {
       "id": "testsc02",
       "name": "Тестовый квест (yml)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:57:06.088Z",
+  "generated_at": "2026-12-29T13:57:10.897Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
@@ -65,24 +65,6 @@
     }
   ],
   "scenarios": [
-    {
-      "id": "c3a01cac417fcf7a",
-      "name": "E2E Pack",
-      "description": "тест",
-      "category": "Другое",
-      "author_id": "944490924208169021",
-      "author_name": "mkop23op",
-      "preview_path": "scenarios/previews/c3a01cac417fcf7a-preview.png",
-      "file_path": "scenarios/files/c3a01cac417fcf7a-pack.zip",
-      "file_name": "pack.zip",
-      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/scenarios/files/c3a01cac417fcf7a-pack.zip",
-      "file_size": 1504,
-      "downloads": 0,
-      "created_at": "2026-12-29T13:57:01.490Z",
-      "updated_at": "2026-12-29T13:57:01.490Z",
-      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/scenario/c3a01cac417fcf7a",
-      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?scenario=c3a01cac417fcf7a"
-    },
     {
       "id": "testsc02",
       "name": "Тестовый квест (yml)",

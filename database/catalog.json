@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:58:23.138Z",
+  "generated_at": "2026-12-29T13:58:28.068Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
@@ -25,24 +25,6 @@
     }
   ],
   "scenarios": [
-    {
-      "id": "7e0239ed312741d5",
-      "name": "Debug Preview",
-      "description": "тест",
-      "category": "Другое",
-      "author_id": "944490924208169021",
-      "author_name": "mkop23op",
-      "preview_path": "scenarios/previews/7e0239ed312741d5-preview.png",
-      "file_path": "scenarios/files/7e0239ed312741d5-debug.txt",
-      "file_name": "debug.txt",
-      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/scenarios/files/7e0239ed312741d5-debug.txt",
-      "file_size": 12,
-      "downloads": 0,
-      "created_at": "2026-12-29T13:58:23.134Z",
-      "updated_at": "2026-12-29T13:58:23.134Z",
-      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/scenario/7e0239ed312741d5",
-      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?scenario=7e0239ed312741d5"
-    },
     {
       "id": "testsc02",
       "name": "Тестовый квест (yml)",

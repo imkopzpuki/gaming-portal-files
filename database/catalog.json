@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:57:10.897Z",
+  "generated_at": "2026-12-29T13:57:15.748Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
@@ -22,26 +22,6 @@
       "updated_at": "2026-12-29T13:56:49.822Z",
       "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/mod/3b851e4fb5947803",
       "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?mod=3b851e4fb5947803"
-    },
-    {
-      "id": "30187b4eebc6f7a1",
-      "name": "E2E Small Mod",
-      "description": "тест",
-      "mc_version": "1.20.1",
-      "loader": "Forge",
-      "mod_version": "1.0.0",
-      "author_id": "944490924208169021",
-      "author_name": "mkop23op",
-      "preview_path": "mods/previews/30187b4eebc6f7a1-preview.png",
-      "file_path": "mods/files/30187b4eebc6f7a1-E2ESmall.jar",
-      "file_name": "E2ESmall.jar",
-      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/mods/files/30187b4eebc6f7a1-E2ESmall.jar",
-      "file_size": 20004,
-      "downloads": 1,
-      "created_at": "2026-12-29T13:56:41.788Z",
-      "updated_at": "2026-12-29T13:56:41.788Z",
-      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/mod/30187b4eebc6f7a1",
-      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?mod=30187b4eebc6f7a1"
     },
     {
       "id": "testmod01",

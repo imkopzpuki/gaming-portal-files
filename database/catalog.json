@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-29T13:59:22.832Z",
+  "generated_at": "2026-12-29T13:59:30.702Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
+    {
+      "id": "5afc1a31f0d051da",
+      "name": "E2E Big Mod",
+      "description": "тест",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "mod_version": "2.0.0",
+      "author_id": "944490924208169021",
+      "author_name": "mkop23op",
+      "preview_path": "mods/previews/5afc1a31f0d051da-preview.png",
+      "file_path": "releases:mod-5afc1a31f0d051da/5afc1a31f0d051da-E2EBig.jar",
+      "file_name": "E2EBig.jar",
+      "download_url": "https://github.com/imkopzpuki/gaming-portal-files/releases/download/mod-5afc1a31f0d051da/5afc1a31f0d051da-E2EBig.jar",
+      "file_size": 1153437,
+      "downloads": 0,
+      "created_at": "2026-12-29T13:59:30.700Z",
+      "updated_at": "2026-12-29T13:59:30.700Z",
+      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/mod/5afc1a31f0d051da",
+      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?mod=5afc1a31f0d051da"
+    },
     {
       "id": "c3c65a3ed4f3a6f8",
       "name": "E2E Small Mod",
@@ -17,7 +37,7 @@
       "file_name": "E2ESmall.jar",
       "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/mods/files/c3c65a3ed4f3a6f8-E2ESmall.jar",
       "file_size": 20004,
-      "downloads": 0,
+      "downloads": 1,
       "created_at": "2026-12-29T13:59:22.830Z",
       "updated_at": "2026-12-29T13:59:22.830Z",
       "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/mod/c3c65a3ed4f3a6f8",

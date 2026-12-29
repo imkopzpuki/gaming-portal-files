@@ -1,0 +1,5 @@
+name: E2E Quest
+marker: E2E_MARKER_123
+steps:
+  - start
+  - end

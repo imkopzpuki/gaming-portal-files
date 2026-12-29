@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:57:01.493Z",
+  "generated_at": "2026-12-29T13:57:06.088Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [],
   "mods": [
@@ -82,24 +82,6 @@
       "updated_at": "2026-12-29T13:57:01.490Z",
       "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/scenario/c3a01cac417fcf7a",
       "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?scenario=c3a01cac417fcf7a"
-    },
-    {
-      "id": "89f8c72de92933b9",
-      "name": "E2E Quest",
-      "description": "тест",
-      "category": "Квест",
-      "author_id": "944490924208169021",
-      "author_name": "mkop23op",
-      "preview_path": "scenarios/previews/89f8c72de92933b9-preview.png",
-      "file_path": "scenarios/files/89f8c72de92933b9-quest.yml",
-      "file_name": "quest.yml",
-      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/scenarios/files/89f8c72de92933b9-quest.yml",
-      "file_size": 64,
-      "downloads": 0,
-      "created_at": "2026-12-29T13:56:56.259Z",
-      "updated_at": "2026-12-29T13:56:56.259Z",
-      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/scenario/89f8c72de92933b9",
-      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?scenario=89f8c72de92933b9"
     },
     {
       "id": "testsc02",

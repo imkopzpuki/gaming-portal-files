@@ -1,25 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:48:47.320Z",
+  "generated_at": "2026-12-30T16:48:52.423Z",
   "site": "https://imkpteam.sevcovaroslav256.workers.dev",
   "skins": [
-    {
-      "id": "091440d466ef922c",
-      "name": "__тест чанковой загрузки__",
-      "description": "Временная публикация E2E-теста, удаляется сразу после проверки.",
-      "category": "Тест",
-      "author_id": "100000000000000001",
-      "author_name": "Dev Admin",
-      "preview_path": "skins/previews/091440d466ef922c-preview.png",
-      "file_path": "skins/files/091440d466ef922c-chunk-test.png",
-      "file_name": "chunk-test.png",
-      "download_url": "https://raw.githubusercontent.com/imkopzpuki/gaming-portal-files/main/skins/files/091440d466ef922c-chunk-test.png",
-      "file_size": 2306868,
-      "downloads": 0,
-      "created_at": "2026-12-30T16:48:47.317Z",
-      "updated_at": "2026-12-30T16:48:47.317Z",
-      "preview_url": "https://imkpteam.sevcovaroslav256.workers.dev/api/preview/skin/091440d466ef922c",
-      "page_url": "https://imkpteam.sevcovaroslav256.workers.dev/?skin=091440d466ef922c"
-    },
     {
       "id": "c095d3a8a1bbe9de",
       "name": "тест",
